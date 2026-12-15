@@ -13,13 +13,15 @@
 # Xen'on <saveliyburk@gmail.com>, 2025.
 # Tanaca <jtanacar@gmail.com>, 2025.
 # William Teles <967teles@gmail.com>, 2026.
+# Igor Fernando Eliseo <higorfernando26@users.noreply.hosted.weblate.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: mousai\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-04-19 17:29+0800\n"
-"PO-Revision-Date: 2026-04-20 10:10+0000\n"
-"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"PO-Revision-Date: 2026-12-15 22:51+0000\n"
+"Last-Translator: Igor Fernando Eliseo "
+"<higorfernando26@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Portuguese (Brazil) <https://hosted.weblate.org/projects/"
 "seadve/mousai/pt_BR/>\n"
 "Language: pt_BR\n"
@@ -27,7 +29,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 5.17.1-dev\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: data/io.github.seadve.Mousai.desktop.in.in:2
 #: data/io.github.seadve.Mousai.metainfo.xml.in.in:7 src/about.rs:12
@@ -43,7 +45,7 @@ msgstr "Identifique músicas em segundos"
 #. Translators: These are search terms to find this application. Do NOT translate or localize the semicolons. The list MUST also end with a semicolon.
 #: data/io.github.seadve.Mousai.desktop.in.in:9
 msgid "Shazam;Audio;Music;Song;Recognize;Identify;Recognition;"
-msgstr "Shazam;Áudio;Música;Canção;Reconhecer;Identificar;Reconhecimento;"
+msgstr "Shazam;Áudio;Música;Música;Reconhecer;Identificar;Reconhecimento;"
 
 #: data/io.github.seadve.Mousai.gschema.xml.in:6
 msgid "Window width"
@@ -116,30 +118,27 @@ msgstr "🎼 Pré-visualize rapidamente a música dentro da interface"
 
 #: data/io.github.seadve.Mousai.metainfo.xml.in.in:19
 msgid "🌐 Browse and listen the song from different providers"
-msgstr "🌐 Navegue e ouça a música de diferentes provedores"
+msgstr "🌐 Navegue e escute músicas de diferentes provedores"
 
 #: data/io.github.seadve.Mousai.metainfo.xml.in.in:20
 msgid "📱 Easy-to-use user interface"
-msgstr "📱 Interface de usuário fácil de usar"
+msgstr "📱 Interface fácil de usar"
 
 #: data/io.github.seadve.Mousai.metainfo.xml.in.in:26
 msgid "Mousai Home Page"
-msgstr ""
+msgstr "Página Inicial do Musa"
 
 #: data/io.github.seadve.Mousai.metainfo.xml.in.in:30
 msgid "Detailed view of identified song"
-msgstr ""
+msgstr "Visão detalhada da musica identificada"
 
 #: data/io.github.seadve.Mousai.metainfo.xml.in.in:34
 msgid "Listening mode detecting the song"
-msgstr ""
+msgstr "Modo de escuta: identificando a música"
 
 #: data/io.github.seadve.Mousai.metainfo.xml.in.in:38
-#, fuzzy
-#| msgid "Recognized Song"
-#| msgid_plural "Recognized Songs"
 msgid "Recognized songs"
-msgstr "Música Reconhecida"
+msgstr "Musicas reconhecidas"
 
 #: data/resources/ui/history_view.ui:6
 msgid "_Preferences"
@@ -350,7 +349,6 @@ msgid "translator-credits"
 msgstr "Vitor Cardoso, Tiago Lucas Flach, inkhorn, john peter sa"
 
 #: src/about.rs:27
-#, fuzzy
 msgid "Donate"
 msgstr "Doar"
 
@@ -364,7 +362,7 @@ msgstr "Traduzir"
 
 #: src/application.rs:209
 msgid "Critical Database Error"
-msgstr "Erro crítico de banco de dados"
+msgstr "Erro crítico do banco de dados"
 
 #: src/application.rs:210
 msgid ""
@@ -554,7 +552,7 @@ msgstr "O resultado estará disponível quando você estiver online novamente"
 
 #: src/window/mod.rs:345
 msgid "Ok, Got It"
-msgstr "OK"
+msgstr "Ok, entendi"
 
 #: src/window/mod.rs:355
 msgid ""
