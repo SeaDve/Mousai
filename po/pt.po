@@ -5,13 +5,14 @@
 # Boud Knight <doubzarref@gmail.com>, 2021.
 # Danilo Alfredo Vieira <danilovieira978@gmail.com>, 2023.
 # Alexandre Vergueiro <alexandrevergueirojr@gmail.com>, 2024.
+# Igor Fernando Eliseo <higorfernandoeliseo2016@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: mousai\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-04-19 17:29+0800\n"
-"PO-Revision-Date: 2026-05-26 10:11+0000\n"
-"Last-Translator: ssantos <ssantos@web.de>\n"
+"PO-Revision-Date: 2026-12-16 23:51+0000\n"
+"Last-Translator: Igor Fernando Eliseo <higorfernandoeliseo2016@gmail.com>\n"
 "Language-Team: Portuguese <https://hosted.weblate.org/projects/seadve/mousai/"
 "pt/>\n"
 "Language: pt\n"
@@ -19,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 2026.6.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: data/io.github.seadve.Mousai.desktop.in.in:2
 #: data/io.github.seadve.Mousai.metainfo.xml.in.in:7 src/about.rs:12
@@ -336,7 +337,9 @@ msgstr "Novo"
 #. Translators: Replace "translator-credits" with your names. Put a comma between.
 #: src/about.rs:18
 msgid "translator-credits"
-msgstr "Vitor Cardoso, Tiago Lucas Flach, inkhorn, john peter sa"
+msgstr ""
+"Vitor Cardoso, Tiago Lucas Flach, inkhorn, john peter sa, Igor Fernando "
+"Eliseo"
 
 #: src/about.rs:27
 msgid "Donate"
